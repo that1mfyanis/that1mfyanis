@@ -35,7 +35,7 @@ I’m a **CS Student** interested in :\
 
 # 🚀 Tech stack
 
-[![My Skills](https://skillicons.dev/icons?i=py,javascript,react,nodejs,c,java,solidity,git,github,linux,docker)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,javascript.typescript,react,nodejs,sql,c,java,solidity,git,github,linux,docker)](https://skillicons.dev)
 
 
 
