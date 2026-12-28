@@ -35,16 +35,9 @@ I’m a **CS Student** interested in :\
 
 # 🚀 Tech stack
 
-[![My Skills](https://skillicons.dev/icons?i=py,c,java,solidity,git,github,linux,docker)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,javascript,react,expresss,c,java,solidity,git,github,linux,docker)](https://skillicons.dev)
 
 
-<p align="center">
- 
- <img src="https://badges.pufler.dev/visits/that1mfyanis/that1mfyanis"/> 
- <img src="https://badges.pufler.dev/repos/that1mfyanis"/>
- <img src="https://badges.pufler.dev/commits/monthly/that1mfyanis" />
-
-</p>
 
 # Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
