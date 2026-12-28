@@ -17,7 +17,7 @@ I’m a **CS Student** interested in :\
 **- Low Level Development**.
 
 - 🔭 I’m currently working on [Raqib](https://github.com/that1mfyanis/pentesting-extension).
-- 🌱 I’m currently learning Cryptography.  
+- 🌱 I’m currently learning Blockchain.  
 ---
 
 <p align="center">
