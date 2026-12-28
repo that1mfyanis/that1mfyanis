@@ -27,7 +27,7 @@ I’m a **CS Student** interested in :\
 - **📍 Ecole nationale superieure d'Informatique (ESI-Alger)** \
   🎓 **Degree**: Master's / State Engineer's Degree \
   📆 **Year**: 2025 - 2028 \
-  🏆 **Specialization**: Computer Science
+  🏆 **Specialization**: Information Systems Engineering
 
 - **📍 Ecole superieure en informatique de Sidi Belabbes (ESI-SBA)** \
   📆 **Year**: 2023 - 2025 \
