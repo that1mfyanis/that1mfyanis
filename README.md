@@ -56,19 +56,6 @@ I’m a **CS Student** interested in :\
 
 
 
-# 📈 My GitHub stats
-
-<!-- <div class="badges-githubstats"> --->
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=that1mfyanis&theme=tokyonight&show_icons=true&hide_border=true&count_private=true"  height="165">
-   <img src="https://github-readme-streak-stats.herokuapp.com/?user=that1mfyanis&theme=tokyonight&hide_border=true"  height="165">
-    <img src = "https://github-readme-stats.vercel.app/api/top-langs/?username=that1mfyanis&theme=tokyonight&hide_border=true&layout=compact">
-  </p>
-<!-- </div> -->
-
-  
-
-
 # 🤝 Lets's Connect  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aitouali-yanis-4662642a9/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:y.aitouali@esi-sba.dz)
 
